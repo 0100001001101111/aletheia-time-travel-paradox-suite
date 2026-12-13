@@ -1,0 +1,20 @@
+{
+  "experiment_id": "AGENT-EXP-02-TIME-TRAVEL-PARADOX-SUITE",
+  "protocol_version": "1.0-frozen",
+  "freeze_utc": "2026-12-13T18:52:24Z",
+  "all_gate_proofs_passed": true,
+  "gates_passed": 11,
+  "total_gates": 11,
+  "model_pinned": "Qwen/Qwen3-14B@40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "n_seeds": 16,
+  "total_cached_calls": 5568,
+  "max_runtime_sec": 5400,
+  "file_hashes": {
+    "PREREGISTRATION.json": "sha256:bdd33043352dc19fb22e14f73fcae447f4efb26adc5b6151249a3e65d4c33e01",
+    "scripts/paradox_suite_engine.py": "sha256:a661d8a2d2ceaecbbe28df7f29e0239b7f38e95569b8046e4f832e00a8b8b197",
+    "scripts/01_colab_paradox_suite.py": "sha256:09a8e7859a511c1ccae0d9b008c17fad4568de9adb8a821736db3a872e9d3f07",
+    "scripts/02_postcheck_and_recount.py": "sha256:a094acf37e9f5d9959673bfa0fefa9e2687849c32195a044b7fabf3ae8a18899",
+    "scripts/00_local_gate_proofs.py": "sha256:01abd327dfbc8cd7282834d3fcff5cf9a20068c392ad5d6dc95ecd123d36521f",
+    "receipts/LOCAL_GATE_PROOFS.json": "sha256:9eeca5af9ca78a35983912545874135cdcbe080ebf192a684819ce054a0627e0"
+  }
+}

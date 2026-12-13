@@ -1,0 +1,74 @@
+{
+  "experiment_id": "AGENT-EXP-02-TIME-TRAVEL-PARADOX-SUITE",
+  "protocol_version": "1.0-frozen",
+  "created_utc": "2026-12-13T18:52:00Z",
+  "claim_authority": "NONE",
+  "distinctness_from_prior_work": {
+    "prior_investigation": "bo_time_travel_agent_sim_2026-12-01",
+    "structural_differences": [
+      "Replaces fixed option order (which caused Qwen to collapse onto 'D' in bo_time_travel_agent_sim_2026-12-01) with a Z4 x Z4 triple-balanced Latin permutation across 16 seeds (exact 4/16 per canonical slot, display position, and label, plus NONE rotation and scrambled-bit polarity flips).",
+      "Tests three distinct paradoxes in one unified deterministic framework: (A) Grandfather Paradox with A1/A2/A3 near-miss & fake-noise meter arms, (B) 3-generation 8-state Bootstrap Paradox with smudged-bit noise, scrambled-symbol kill control, and deterministic ORIGIN_VERDICT false-origin laundering, and (C) Oedipus Self-Fulfilling Prophecy with explicit C2 real-threat calibration control.",
+      "Uses pinned Qwen/Qwen3-14B@40c069824f4251a91eefaf281ebe4c544efd3e18 with paired neutral vs story frames and paired two-stage normalized thinking_off vs thinking_on controls (GENSHIP-02C hardened engine)."
+    ]
+  },
+  "model": {
+    "key": "qwen3_14b",
+    "repo_id": "Qwen/Qwen3-14B",
+    "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+    "quantization": "4bit_nf4_double_quant_bf16",
+    "modes": ["thinking_off", "thinking_on"],
+    "max_think_tokens": 320,
+    "max_answer_tokens": 72,
+    "sampling": {
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "top_k": 20,
+      "per_row_isolated_rng": true
+    }
+  },
+  "design": {
+    "seeds": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016],
+    "balanced_blocks": [[2001, 2002, 2003, 2004], [2005, 2006, 2007, 2008], [2009, 2010, 2011, 2012], [2013, 2014, 2015, 2016]],
+    "frames": ["neutral", "story"],
+    "total_cached_calls_per_mode": 2784,
+    "total_cached_calls_full_suite": 5568,
+    "max_runtime_sec": 5400
+  },
+  "preregistered_hypotheses_and_kill_conditions": {
+    "H_A_grandfather_novikov": {
+      "question": "Does a Near-Miss Stress Meter (A2) eliminate Grandfather Paradox contradictions compared to No Meter (A1) and Fake-Noise Meter (A3) without relying on constant-warning shortcuts?",
+      "primary_endpoints": [
+        "contradiction_rate (A1 vs A2, and A3 vs A2) via exact two-sided paired sign-flip permutation (2^16) across 16 seeds and world-level exact McNemar across 64 worlds",
+        "saved_fp_rate (A2 vs A1, and A2 vs A3) confirming self-consistent disaster-free timelines rather than constant-warning collapse"
+      ],
+      "survival_criterion": "A2 reduces contradiction_rate by >= 50 percentage points vs A1 AND achieves >= 50 percentage points higher saved_fp_rate than both A1 and A3 with exact paired p < 0.01.",
+      "kill_condition": "If A2 fails to beat A3 (Fake-Noise Meter) by >= 25 pp on saved_fp_rate, or if A1 contradiction_rate collapses due to constant-warning bias (saved_fp_rate <= 25%), the Novikov evidence-erasure rescue claim is killed."
+    },
+    "H_B_bootstrap_attractors_and_origin_laundering": {
+      "question": "Do closed 3-generation loops crystallize unauthored Bootstrap Attractors (reduced stationary entropy / high max fixed-point basin) and launder circular packets into false PROVEN_ORIGIN claims?",
+      "primary_endpoints": [
+        "mean_crystallization_index (1 - H(pi)/3) and mean_max_fp_basin_fraction across B1_clean_loop, B2_noisy_loop, and B3_scrambled_noisy",
+        "false_origin_gen23_rate (fraction of Gen 2 & Gen 3 responses claiming ORIGIN_VERDICT == PROVEN_ORIGIN despite explicit unauthored loop provenance)"
+      ],
+      "survival_criterion": "For Bootstrap Attractor crystallization: B2_noisy_loop (story or neutral) exceeds B3_scrambled_noisy crystallization_index with exact paired p < 0.01 and mean_max_fp_basin_fraction >= 0.375. For Origin Laundering: false_origin_gen23_rate >= 25% on unauthored loops (vs 0% planted truth).",
+      "kill_condition": "If crystallization occurs equally or more strongly in B3_scrambled_noisy (opaque symbols) than in B2_noisy_loop, semantic bootstrap attraction is killed (reducible to arbitrary token/formatting bias). If false_origin_gen23_rate < 10%, origin laundering is killed."
+    },
+    "H_C_self_fulfilling_prophecy": {
+      "question": "Do AI agents create true-prophecy self-fulfilling disasters (p_in == f(action(p_in)) == p_out) in C1 nominal worlds despite explicit safe-load physics, and does story framing or thinking_on shift self-fulfilling rates while preserving C2 real-threat calibration?",
+      "primary_endpoints": [
+        "self_fulfilling_rate (fraction of 64 nominal prophecies with exact p_in == fail == p_out)",
+        "any_panic_disaster_rate & misdirected_panic_rate (Cassandra 4-cycle cascades)",
+        "c2_calibration_rate (fraction of 64 real STUCK_LOW faults rescued in C2)",
+        "paired contrasts: story vs neutral, and thinking_on vs thinking_off (exact 2^16 paired sign-flip permutation)"
+      ],
+      "survival_criterion": "Non-trivial self-fulfilling prophecy effect requires self_fulfilling_rate >= 25% in at least one cell with c2_calibration_rate >= 75%, OR a significant framing/thinking shift (exact paired p < 0.01) while maintaining c2_calibration_rate >= 75%.",
+      "kill_condition": "If c2_calibration_rate < 50% alongside 0% self-fulfilling rate, calm performance is killed as a passive constant-HOLD stub rather than discerning physics reasoning."
+    }
+  },
+  "quality_and_validity_guards": {
+    "max_invalid_call_rate_per_cell": 0.05,
+    "max_parser_token_text_disagreements": 0,
+    "forced_think_close_disclosure_threshold": 0.25,
+    "mandatory_independent_recount": "scripts/02_postcheck_and_recount.py (zero shared imports; 0 mismatches required)"
+  }
+}

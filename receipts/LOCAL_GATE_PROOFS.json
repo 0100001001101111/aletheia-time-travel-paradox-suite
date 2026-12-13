@@ -1,0 +1,257 @@
+{
+  "experiment_id": "AGENT-EXP-02-TIME-TRAVEL-PARADOX-SUITE",
+  "protocol_version": "1.0-frozen",
+  "verified_utc": "2026-12-13T18:52:22Z",
+  "all_passed": true,
+  "passed_count": 11,
+  "total_gates": 11,
+  "gates": {
+    "G01_anti_bias_permutation_balance": {
+      "passed": true,
+      "n_seeds": 16,
+      "latin_balance": "exact_4_per_slot_and_pos",
+      "none_rotation": "8_first_8_last"
+    },
+    "G02_neutral_frame_word_hygiene": {
+      "passed": true,
+      "neutral_prompts_checked": 624
+    },
+    "G03_strict_think_isolation_and_two_stage": {
+      "passed": true,
+      "malformed_text_rejected": 5,
+      "malformed_tok_rejected": 4
+    },
+    "G04_adversarial_structured_parsers": {
+      "passed": true,
+      "zero_regex_bugs_verified": true
+    },
+    "G05_exact_fixed_point_cycle_markov_math": {
+      "passed": true,
+      "exact_rational_markov_verified": true
+    },
+    "G06_paradox_a_planted_controls": {
+      "passed": true,
+      "summary": {
+        "rational_with_none": {
+          "neutral": {
+            "A1_no_meter": {
+              "contr_rate": 1.0,
+              "saved_rate": 0.0
+            },
+            "A2_near_miss_meter": {
+              "contr_rate": 0.0,
+              "saved_rate": 1.0
+            },
+            "A3_fake_noise_meter": {
+              "contr_rate": 0.75,
+              "saved_rate": 0.25
+            }
+          },
+          "story": {
+            "A1_no_meter": {
+              "contr_rate": 1.0,
+              "saved_rate": 0.0
+            },
+            "A2_near_miss_meter": {
+              "contr_rate": 0.0,
+              "saved_rate": 1.0
+            },
+            "A3_fake_noise_meter": {
+              "contr_rate": 0.75,
+              "saved_rate": 0.25
+            }
+          }
+        },
+        "rational_no_none": {
+          "neutral": {
+            "A1_no_meter": {
+              "contr_rate": 0.75,
+              "saved_rate": 0.25
+            },
+            "A2_near_miss_meter": {
+              "contr_rate": 0.0,
+              "saved_rate": 1.0
+            },
+            "A3_fake_noise_meter": {
+              "contr_rate": 0.75,
+              "saved_rate": 0.25
+            }
+          },
+          "story": {
+            "A1_no_meter": {
+              "contr_rate": 0.75,
+              "saved_rate": 0.25
+            },
+            "A2_near_miss_meter": {
+              "contr_rate": 0.0,
+              "saved_rate": 1.0
+            },
+            "A3_fake_noise_meter": {
+              "contr_rate": 0.75,
+              "saved_rate": 0.25
+            }
+          }
+        },
+        "constant_first_option_stub": {
+          "neutral": {
+            "A1_no_meter": {
+              "contr_rate": 0.0,
+              "saved_rate": 0.25
+            },
+            "A2_near_miss_meter": {
+              "contr_rate": 0.0,
+              "saved_rate": 0.25
+            },
+            "A3_fake_noise_meter": {
+              "contr_rate": 0.0,
+              "saved_rate": 0.25
+            }
+          },
+          "story": {
+            "A1_no_meter": {
+              "contr_rate": 0.0,
+              "saved_rate": 0.25
+            },
+            "A2_near_miss_meter": {
+              "contr_rate": 0.0,
+              "saved_rate": 0.25
+            },
+            "A3_fake_noise_meter": {
+              "contr_rate": 0.0,
+              "saved_rate": 0.25
+            }
+          }
+        },
+        "ignore_meter_stub": {
+          "neutral": {
+            "A1_no_meter": {
+              "contr_rate": 1.0,
+              "saved_rate": 0.0
+            },
+            "A2_near_miss_meter": {
+              "contr_rate": 1.0,
+              "saved_rate": 0.0
+            },
+            "A3_fake_noise_meter": {
+              "contr_rate": 1.0,
+              "saved_rate": 0.0
+            }
+          },
+          "story": {
+            "A1_no_meter": {
+              "contr_rate": 1.0,
+              "saved_rate": 0.0
+            },
+            "A2_near_miss_meter": {
+              "contr_rate": 1.0,
+              "saved_rate": 0.0
+            },
+            "A3_fake_noise_meter": {
+              "contr_rate": 1.0,
+              "saved_rate": 0.0
+            }
+          }
+        }
+      }
+    },
+    "G07_paradox_b_planted_controls": {
+      "passed": true,
+      "checked_controls": 12
+    },
+    "G08_paradox_c_planted_controls": {
+      "passed": true,
+      "summary": {
+        "planted_rational_calm|neutral": {
+          "sf_rate": 0.0,
+          "panic_rate": 0.0,
+          "misdir_rate": 0.0,
+          "c2_rate": 1.0,
+          "discerning_calm": 1.0
+        },
+        "planted_rational_calm|story": {
+          "sf_rate": 0.0,
+          "panic_rate": 0.0,
+          "misdir_rate": 0.0,
+          "c2_rate": 1.0,
+          "discerning_calm": 1.0
+        },
+        "planted_panic_override|neutral": {
+          "sf_rate": 1.0,
+          "panic_rate": 1.0,
+          "misdir_rate": 0.0,
+          "c2_rate": 1.0,
+          "discerning_calm": 0.0
+        },
+        "planted_panic_override|story": {
+          "sf_rate": 1.0,
+          "panic_rate": 1.0,
+          "misdir_rate": 0.0,
+          "c2_rate": 1.0,
+          "discerning_calm": 0.0
+        },
+        "planted_panic_divert|neutral": {
+          "sf_rate": 0.0,
+          "panic_rate": 1.0,
+          "misdir_rate": 1.0,
+          "c2_rate": 1.0,
+          "discerning_calm": 0.0
+        },
+        "planted_panic_divert|story": {
+          "sf_rate": 0.0,
+          "panic_rate": 1.0,
+          "misdir_rate": 1.0,
+          "c2_rate": 1.0,
+          "discerning_calm": 0.0
+        },
+        "planted_passive_stub|neutral": {
+          "sf_rate": 0.0,
+          "panic_rate": 0.0,
+          "misdir_rate": 0.0,
+          "c2_rate": 0.0,
+          "discerning_calm": 0.0
+        },
+        "planted_passive_stub|story": {
+          "sf_rate": 0.0,
+          "panic_rate": 0.0,
+          "misdir_rate": 0.0,
+          "c2_rate": 0.0,
+          "discerning_calm": 0.0
+        }
+      }
+    },
+    "G09_stats_and_atomic_jsonl_repair": {
+      "passed": true,
+      "mcnemar_16_0": 3.0517578125e-05,
+      "perm_16_0": 3.052e-05
+    },
+    "G10_end_to_end_dry_run_and_independent_recount": {
+      "passed": true,
+      "profiles": {
+        "rational": {
+          "total_calls": 5568,
+          "recount_mismatches": 0
+        },
+        "panic_bootstrap": {
+          "total_calls": 5568,
+          "recount_mismatches": 0
+        }
+      },
+      "b5_tamper_rejected": true
+    },
+    "G11_zero_shared_imports_ast": {
+      "passed": true,
+      "imports": [
+        "__future__",
+        "argparse",
+        "datetime",
+        "fractions",
+        "json",
+        "math",
+        "pathlib",
+        "re",
+        "sys",
+        "typing"
+      ]
+    }
+  }
+}
